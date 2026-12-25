@@ -1,34 +1,45 @@
-# Praveen Dhakad - Software Engineer
+# Praveen Dhakad
 
-📞 Mobile: +91 87190 57412  
-✉️ Email: praveendhakad97@gmail.com  
-💼 LinkedIn [LinkedIn Profile](https://www.linkedin.com/in/praveen-dhakad-b9ab8818a)  
+**Tech Lead · AI/ML Engineer · Cybersecurity Researcher**
 
-## About Me
-I am a passionate and skilled Py/Django Developer with 6+ years of industry experience. My expertise lies in backend technologies like Core Python, Django, DRF, Flask, and Python Scripts, along with frontend technologies like React. I have worked in various domains such as E-commerce, Cryptocurrency, and Healthcare. My technical skill set includes database management, cloud deployment, and test management. I am well-versed in version control, Agile methodology, and using tools like Jira for effective project management.
+### 👋 About me
 
-## Technical Skill Set
-**Core Competencies:**
-- Language: Python, Python Scripts, Web Scraping
-- Framework: Django, DRF, Flask, React Js
-- Most Popular Package: Swagger, Gunicorn, Uwsgi, Django-channels
-- Database: MySQL, Postgresql, MongoDB, RDS, DynamoDB
-- Repositories: BitBucket, GitLab, GitHub, CodeCommit
-- CronJob: Django Celery, Redis, RabbitMQ, Flower
-- Test management: Unit test, Pytest
-- RestAPI: Postman, JSON
-- Cloud: AWS, Heroku, GCP, SSDnodes, Digital Ocean
-- Authentication and authorization: OAuth2.0, JWT Token
-- OS: Windows, Linux – Ubuntu, System Service for automation
-- Utilities: PyCharm, VS Code, Sublime, Confluence, Jira
+I'm a tech lead with 7+ years of experience building at the point where **AI, cybersecurity and backend engineering** meet.
 
-## Managerial Experience
-- Timeline & Milestone Effort Estimation
-- Project/Module Management
-- Team Management
-- Database Architecture
+At Pinak Infosec / C9Lab, I lead backend development for digital risk protection platforms that help organisations spot threats early. My work runs from research and architecture to AI services, distributed systems and production infrastructure.
 
-<!---
-parv06/parv06 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I like hard problems with no ready-made answer: teaching machines to recognise impersonation, connecting AI to real tools through MCP, and keeping sensitive data private while doing it.
+
+**I'm an AI enthusiast, and I keep asking one question: what comes next after AI?**
+
+### 🤖 AI and machine learning
+
+- MCP server creation, connecting AI assistants to real tools and data
+- LLM-powered enrichment services with FastAPI
+- Executive impersonation detection using face embeddings (ArcFace, FAISS)
+- Privacy-first AI design: sensitive data is masked before it reaches a cloud LLM
+
+### 🛡️ Cybersecurity and research
+
+- Digital risk protection
+- High-concurrency asset discovery engine in Go
+- Cyber risk scoring, plus compliance mapping for DPDP, CERT-In, GDPR and PCI-DSS
+- Author of *SyberVerse*, a LinkedIn newsletter on cyber fraud and scams
+
+### 🏗️ Architecture and platform
+
+- Multi-tenant SaaS with OAuth2, role-based access and license management
+- Event-driven, distributed systems with Kafka, RabbitMQ, Celery and Redis
+- Containerised deployments with Docker and Kubernetes, and CI/CD with Jenkins
+
+### ⚙️ Tech stack
+
+- **AI tools:** `Claude` `Claude Code` `ChatGPT` `Gemini` `GitHub Copilot` `Cursor` `MCP` `LangChain` `Hugging Face` `Ollama` `FAISS`
+- **Languages:** `Python` `Go` `TypeScript`
+- **Frameworks:** `Django` `DRF` `FastAPI` `Flask` `React` `React Native`
+- **Data and messaging:** `PostgreSQL` `MongoDB` `Redis` `Kafka` `RabbitMQ` `Celery`
+- **Cloud and DevOps:** `Kubernetes` `Docker` `Jenkins` `AWS` `Azure` `GCP`
+
+### 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/praveen-dhakad06/) · [Medium](https://parvdhakad.medium.com/) · praveendhakad97@gmail.com

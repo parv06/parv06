@@ -12,6 +12,16 @@ I like hard problems with no ready-made answer: teaching machines to recognise i
 
 **I'm an AI enthusiast, and I keep asking one question: what comes next after AI?**
 
+### 📰 My newsletter: SyberVerse
+
+I write [**SyberVerse**](https://www.linkedin.com/newsletters/syberverse-7466019824478044161/), a LinkedIn newsletter on practical cybersecurity, online fraud and scams, with **3,000+ subscribers**.
+
+Recent issues:
+
+- [Your Security Tools Are the Supply Chain](https://www.linkedin.com/pulse/your-security-tools-supply-chain-praveen-dhakad-yhnsf/)
+- [The Business That Isn't Yours](https://www.linkedin.com/pulse/business-isnt-yours-how-scammers-impersonate-companies-praveen-dhakad-yixrf/)
+- [The Fraud Files: August 2026 Recap](https://www.linkedin.com/pulse/fraud-files-august-2026-recap-praveen-dhakad-l0ngf/)
+
 ### 🤖 AI and machine learning
 
 - MCP server creation, connecting AI assistants to real tools and data
@@ -24,7 +34,6 @@ I like hard problems with no ready-made answer: teaching machines to recognise i
 - Digital risk protection
 - High-concurrency asset discovery engine in Go
 - Cyber risk scoring, plus compliance mapping for DPDP, CERT-In, GDPR and PCI-DSS
-- Author of *SyberVerse*, a LinkedIn newsletter on cyber fraud and scams
 
 ### 🏗️ Architecture and platform
 
@@ -42,4 +51,4 @@ I like hard problems with no ready-made answer: teaching machines to recognise i
 
 ### 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/praveen-dhakad06/) · [Medium](https://parvdhakad.medium.com/) · praveendhakad97@gmail.com
+[LinkedIn](https://www.linkedin.com/in/praveen-dhakad06/) · [SyberVerse](https://www.linkedin.com/newsletters/syberverse-7466019824478044161/) · [Medium](https://parvdhakad.medium.com/) · praveendhakad97@gmail.com
